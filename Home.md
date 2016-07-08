@@ -1,4 +1,4 @@
-Welcome to the CustomSeleniumChromeBindings wiki! <br/>
+Welcome to how to write our own custom selenium bindings wiki! <br/>
 
 
 This project is created to understand how webdriver and selenium bindings bindings works.<br/>
